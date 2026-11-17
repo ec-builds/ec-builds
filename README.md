@@ -101,12 +101,6 @@ The homelab is currently completing **Phase 2 (Build & Explore)** while progress
 ➡️ [View the detailed homelab roadmap](https://github.com/ec-builds/enterprise-homelab/blob/main/docs/roadmap.md)
 
 
-## Professional Development
-
-Currently pursuing:
-
-- CompTIA Security+
-
 
 ## Connect
 
