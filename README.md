@@ -15,7 +15,7 @@ An enterprise-focused homelab built on repurposed hardware that showcases infras
 
 ## About
 
-I’m Emmanuel, a Systems & Network Administrator with experience supporting enterprise IT across healthcare, aerospace, and non-profit organizations. I built this repo to build deeper skills in infrastructure, identify, and security.
+I’m Emmanuel, a Systems & Network Administrator with experience supporting enterprise IT across healthcare, aerospace, and non-profit organizations. I built this repo to build deeper skills in infrastructure, identity, and security.
 
 Through my years of working in enterprise IT I’ve learned that reliable infrastructure isn’t just about deploying technology. It’s about building systems that are secure, well documented, and easy to maintain.
 
