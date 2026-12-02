@@ -3,13 +3,19 @@
 This GitHub is my technical portfolio, documenting enterprise-inspired infrastructure projects, configurations, and lessons learned as I continue growing in systems administration, cloud, automation, and security.
 
 
-## Featured Project
+## Featured Projects
 
 ### 🏗️ Enterprise Homelab
 
 An enterprise-focused homelab built on repurposed hardware that showcases infrastructure projects across virtualization, Active Directory, networking, Linux, containerization, monitoring, automation, and security.
 
 ➡️ [enterprise-homelab](https://github.com/ec-builds/enterprise-homelab)
+
+### 📚 Infrastructure Reference Library
+
+80+ step-by-step guides written while building the lab: Proxmox, Windows Server and Active Directory, Intune and Microsoft Graph, Linux, Docker, Cisco, WireGuard, UPS power protection and more. Reused across projects, link-checked weekly, and published as a searchable site.
+
+➡️ [Browse the reference library](https://ec-builds.com/reference/)
 
 
 
